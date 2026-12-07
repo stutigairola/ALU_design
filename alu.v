@@ -9,6 +9,7 @@ module ALU(x,y,a,b,opcode);
       4'b0001: x= a^b;
       4'b0010: {y,x}= a+b;
       4'b0011: {y,x}= a-b;
+      4'b0100: x= a|b;
       default: $display("Invalid");
     endcase
   endmodule
